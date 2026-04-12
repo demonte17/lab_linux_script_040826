@@ -1,14 +1,23 @@
 #!/bin/bash
 
 ## What is the technical term for the code on Line 1
+
+# Answer : The technical term for the code on Line 1 is "shebang" or "hashbang". It indicates the interpreter that should be used to execute the script, in this case, "/bin/bash".
+
 ## What does it accomplish
+
+# AnswerThe shebang line tells the operating system which interpreter to use when executing the script. It allows the script to be run as an executable without needing to specify the interpreter explicitly each time. In this case, it ensures that the script is executed using the Bash shell.
 
 # ----------------------------
 # Simple File Processing Script
 # ----------------------------
 
-##Explain lines 11 - 13. What are they and where are they used later in the script?
+##Explain lines 18 - 20. What are they and where are they used later in the script?
 
+# Lines 18-20 are variable assignments. They define the input file, output directory, and output file that will be used later in the script. The variables are used to specify the paths for reading the input data and writing the processed output.
+# - `INPUT_FILE` is set to "input/test1.txt", which is the file that the script will read from.
+# - `OUTPUT_DIR` is set to "output", which is the directory where the processed output will be saved.
+# - `OUTPUT_FILE` is set to "output/processed.txt", which is the specific file where the processed lines will be written.   
 
 INPUT_FILE="input/test1.txt"
 OUTPUT_DIR="output"
